@@ -1,0 +1,32 @@
+LinkedIn Profile and Professional Networking
+
+Job applications are only one way to find an IT role. Recommendations,
+professional relationships, and well-targeted outreach can also help you
+learn about teams and opportunities, particularly when entering the industry.
+
+Your LinkedIn headline should communicate your target role and relevant
+technologies. Instead of "Looking for work," consider "Junior Python
+Developer | FastAPI, SQL, Streamlit | AI and RAG Applications." These are
+terms recruiters may use when searching for candidates.
+
+The About section should tell your career-transition story in four or five
+sentences: your previous background, why you chose IT, what you have built,
+and which opportunities you are pursuing. Use the Featured or Projects
+section to link to GitHub repositories, live demos, or short demonstration
+videos when available.
+
+Keep introductory messages short and personal. State why you are contacting
+someone and make a small, respectful request: "I noticed that you moved
+from sales into QA. I am making a similar transition and would appreciate
+a short conversation about what helped you most." Avoid mass-sending
+identical requests or immediately asking strangers for a job.
+
+Sharing your learning progress can make your work visible. For example,
+write a short post about a finished project, include a screenshot, and
+explain one technical challenge and how you resolved it. Focus on useful,
+authentic updates rather than posting for the sake of posting.
+
+Meetups, conferences, workshops, and online communities are other places
+to meet professionals. The goal is not to collect contacts; it is to build
+a few genuine relationships with people who can share advice, feedback,
+or opportunities.

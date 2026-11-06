@@ -1,0 +1,31 @@
+Technical Interviews for Junior Developers
+
+In a junior technical interview, you are not expected to know everything.
+Interviewers usually assess your fundamentals (data types, functions,
+control flow, lists, and dictionaries) and how you approach unfamiliar
+problems.
+
+During a live coding exercise, explain your reasoning. Say how you understand
+the requirement, which approaches you are considering, and why you prefer one.
+This gives the interviewer an opportunity to discuss your decisions and help
+clarify the task.
+
+Ask questions before writing code. What types of inputs are expected? What
+should happen if a list is empty? Can there be duplicate values? These
+questions show that you are thinking about real-world edge cases, not just
+the happy path.
+
+If you do not know an answer, say so and explain how you would investigate:
+"I have not used that feature yet, but I would check the documentation and
+try a small example." A transparent answer is better than inventing a
+confident-sounding explanation.
+
+Common junior Python topics include the differences between lists, tuples,
+sets, and dictionaries; functions, *args and **kwargs; error handling with
+try/except; classes and objects; REST APIs and status codes such as 200,
+201, 400, 404, and 500; and Git fundamentals such as branching.
+
+Prepare two or three useful questions for the interviewer: "What does the
+first month look like for a junior developer?", "How is code review
+organized?", or "Which technologies does this team use?" Relevant
+questions demonstrate your interest in the actual work.

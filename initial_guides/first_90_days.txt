@@ -1,0 +1,29 @@
+Your First 90 Days in an IT Job
+
+In the first few weeks, a junior developer is primarily expected to learn
+the project, codebase, tools, and people. The initial goal is to build
+context and gradually become productive, not to know everything immediately.
+
+Ask well-prepared questions. Before reaching out, spend a reasonable amount
+of time investigating and show what you tried: "I followed the README to
+start the project locally, but I receive error X. I have already checked
+Y and Z." This makes it easier for colleagues to help effectively.
+
+Keep personal notes with project setup steps, useful commands, ownership
+of different systems, and important decisions. Good notes prevent repeated
+questions and may later become useful onboarding documentation.
+
+Treat code review as a learning opportunity rather than a personal
+criticism. Thank reviewers, ask for clarification when needed, and apply
+the changes. Try to recognize recurring feedback and improve the next
+iteration of your work.
+
+Use one-to-one meetings with your manager or mentor to request concrete
+feedback: "What should I do differently?" or "Which skills should I
+prioritize over the next three months?" Asking early helps you adjust
+before a formal performance review.
+
+By day 90, a realistic objective might be completing small tasks with
+increasing independence, knowing where to find information, and having
+received specific feedback about your contributions. Expectations differ
+by company, team, and onboarding process.

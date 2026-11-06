@@ -1,0 +1,32 @@
+Building a Strong GitHub Portfolio
+
+For someone without professional IT experience, a portfolio gives employers
+concrete evidence of technical skills. A reviewer may open just one or two
+repositories and look for working instructions, understandable structure,
+and clear documentation.
+
+Two or three complete projects are generally more persuasive than many
+unfinished experiments. A complete project solves a recognizable problem,
+organizes code into modules with clear responsibilities, and includes
+instructions for setup and testing.
+
+The README is a project's front page. It should explain what the application
+does, identify its technology stack, show a relevant screenshot where
+possible, provide setup and run commands, and mention what you learned or
+would improve next. Good documentation helps reviewers evaluate your work.
+
+Commit history can demonstrate your workflow. Focused commits with meaningful
+messages such as "Add amount validation to transaction schema" are easier to
+review than a single unexplained "final" commit. A compact history is not
+necessarily a problem, but clear changes make the process easier to follow.
+
+Never commit credentials, API keys, or passwords. Use environment variables
+or an appropriately ignored local .env file. If you accidentally publish a
+secret, revoke or rotate it; simply removing it from the latest commit may
+not remove it from Git history.
+
+Choose projects relevant to the roles you want: a database-backed API for
+backend development; a pandas analysis and visualizations for data roles;
+or a RAG application or LLM agent for AI application development. A project
+based on a problem from your previous field can be especially compelling
+because it demonstrates domain knowledge alongside programming skills.

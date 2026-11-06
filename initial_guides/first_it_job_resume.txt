@@ -1,0 +1,32 @@
+Writing Your Resume for Your First IT Job
+
+Recruiters often scan resumes quickly, looking for three things: the role you
+are targeting, the technologies you know, and evidence of what you have built.
+Make this information easy to find near the top of the page.
+
+For a junior candidate, a one-page resume is often enough. A useful structure
+is: contact details (including GitHub and LinkedIn links), a two- or
+three-line professional summary, technical skills, projects, previous work
+experience, and education. Place projects before work experience when your
+previous roles were outside the technology sector.
+
+Avoid vague summaries such as "highly motivated and eager to learn." Instead,
+state your goal and evidence: "Junior Python developer who has built three
+web applications with FastAPI and Streamlit, including a RAG-powered AI
+assistant."
+
+For each project, explain the problem it solves, the technologies used, and a
+specific result or engineering challenge. Example: "Personal budget application
+(FastAPI, MySQL, Streamlit): built seven REST endpoints, added Pydantic
+validation, and implemented an AI assistant that records expenses from
+natural-language input."
+
+Do not hide experience from another industry. Translate it into skills that
+matter in IT: customer communication, meeting deadlines, organization,
+attention to detail, and problem-solving. Sales experience can demonstrate
+user empathy; accounting experience can demonstrate accuracy with data.
+
+Common mistakes include lengthy resumes, technology lists with no supporting
+projects, unnecessary personal details, spelling errors, and sending exactly
+the same resume to every employer. Adapt your resume to the requirements and
+keywords of each position, without claiming skills you do not possess.

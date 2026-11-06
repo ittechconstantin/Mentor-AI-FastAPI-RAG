@@ -1,0 +1,36 @@
+Entry-Level Career Paths in IT
+
+Backend developer: builds the server-side components of applications,
+including APIs, business logic, and database access. Common technologies
+include Python (FastAPI or Django), Java, C#, Node.js, and SQL. This is
+closely related to projects built with FastAPI and MySQL.
+
+Frontend developer: builds the interface users interact with in the
+browser. Typical technologies include HTML, CSS, JavaScript, and frameworks
+such as React or Angular. This may suit people who enjoy both visual design
+and interactive behavior.
+
+QA (Quality Assurance) engineer or tester: checks that software works as
+expected, writes test cases, and reports defects. Manual QA focuses on
+hands-on verification; QA automation adds programming, often using tools
+such as pytest or Selenium. Both require methodical thinking.
+
+Data analyst: turns raw data into insights for business decisions through
+reports, charts, and trends. Common tools include SQL, Excel, Python with
+pandas, Power BI, and Tableau. Previous experience in accounting, sales,
+or logistics can provide useful domain knowledge.
+
+DevOps or cloud engineer: works with deployment infrastructure, servers,
+cloud services (such as AWS or Azure), delivery automation, and monitoring.
+Some entry-level positions exist, although many roles require prior
+systems or development experience.
+
+AI application engineer: integrates language models into applications,
+such as chatbots, agents, and retrieval-augmented generation (RAG) systems.
+This combines backend skills with model APIs, data pipelines, evaluation,
+and practical software engineering.
+
+When choosing a path, consider what you enjoy doing regularly: designing
+business logic (backend), creating interfaces (frontend), finding defects
+(QA), or drawing conclusions from data (analytics). Build small projects
+to test your interest before committing to a specialization.
