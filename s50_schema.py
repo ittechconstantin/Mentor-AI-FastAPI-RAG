@@ -4,7 +4,7 @@ from typing import Literal
 from pydantic import BaseModel, Field
 
 
-class Categorie(str, Enum):
+class Category(str, Enum):
     CV_PORTOFOLIU = "CV si portofoliu"
     INTERVIU = "Interviu"
     NEGOCIERE = "Negociere"
@@ -12,25 +12,25 @@ class Categorie(str, Enum):
     LA_JOB = "La job"
     ALTELE = "Altele"
 
-class GhidIn(BaseModel):
+class GuideCreate(BaseModel):
     titlu: str=Field(min_length=3, max_length=200)
-    categorie: Categorie
+    categorie: Category
     continut: str=Field(min_length=50)
 
 
-class MesajChat(BaseModel):
+class ChatMessage(BaseModel):
     role: Literal["user", "assistant"]
     content: str
 
-class ChatIn(BaseModel):
+class ChatRequest(BaseModel):
     mesaj: str = Field(min_length=1)
-    istoric: list[MesajChat] = []
+    istoric: list[ChatMessage] = []
 
 
-class ApelTool(BaseModel):
+class ToolCall(BaseModel):
     tool: str
     rezultat: str
 
-class ChatOut(BaseModel):
+class ChatResponse(BaseModel):
     raspuns: str
-    apeluri: list[ApelTool]
+    apeluri: list[ToolCall]

@@ -7,7 +7,7 @@ from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, sessionmaker
 
 user = 'root'
 password = os.getenv("MYSQL_PASSWORD", "")
-engine = create_engine(os.getenv("DATABASE_URL", f"mysql+pymysql://{user}:{password}@localhost:3306/curs"))
+engine = create_engine(os.getenv("DATABASE_URL", f"mysql+pymysql://{user}:{password}@localhost:3306/mentor_ai_en"))
 SessionLocal = sessionmaker(bind=engine, expire_on_commit=False)
 
 
@@ -35,14 +35,14 @@ def reset_db():
 FOLDER_GHIDURI_INITIALE = "initial_guides"
 
 CATEGORIE_PE_FISIER = {
-    "first_it_job_resume.txt":    "CV si portofoliu",
-    "github_portfolio.txt":      "CV si portofoliu",
-    "linkedin_networking.txt":   "CV si portofoliu",
-    "behavioral_interview.txt":  "Interviu",
-    "technical_interview.txt":   "Interviu",
-    "salary_negotiation.txt":    "Negociere",
-    "it_career_paths.txt":      "Roluri IT",
-    "first_90_days.txt":        "La job",
+    "first_it_job_resume.txt":    "CV and portofolio",
+    "github_portfolio.txt":      "CV and portofolio",
+    "linkedin_networking.txt":   "CV and portofolio",
+    "behavioral_interview.txt":  "Interwiew",
+    "technical_interview.txt":   "Interwiew",
+    "salary_negotiation.txt":    "Negociation",
+    "it_career_paths.txt":      "IT Roles",
+    "first_90_days.txt":        "On the job",
 }
 
 
@@ -56,7 +56,7 @@ def adauga_date_initiale(s):
             text = f.read()
 
         prima_linie, rest = text.split("\n", 1)
-        categorie = CATEGORIE_PE_FISIER.get(nume_fisier, "Altele")
+        categorie = CATEGORIE_PE_FISIER.get(nume_fisier, "Others")
         s.add(Ghid(titlu=prima_linie.strip(), categorie=categorie,
                    continut=rest.strip(), data=date.today()))
     s.commit()

@@ -170,13 +170,13 @@ Open the local URL shown by Streamlit (usually <http://localhost:8501>). Keep th
 
 The **user interface is in English**, but the original route names, JSON field names, and stored category values remain unchanged for compatibility.
 
-| Method | Endpoint | Purpose |
-| --- | --- | --- |
-| `GET` | `/ghiduri` | List guides; optional `categorie` filter |
-| `POST` | `/ghiduri` | Create a guide and add it to the index |
-| `DELETE` | `/ghiduri/{ghid_id}` | Delete a guide from the database and index |
-| `GET` | `/cauta` | Semantic search with `intrebare` and optional `n` (1–5) |
-| `POST` | `/chat` | Chat with `mesaj` and optional `istoric` |
+| Method | Endpoint            | Purpose |
+| --- |---------------------| --- |
+| `GET` | `/guides`           | List guides; optional `categorie` filter |
+| `POST` | `/guides`           | Create a guide and add it to the index |
+| `DELETE` | `/guides/{guide_id}` | Delete a guide from the database and index |
+| `GET` | `/search`           | Semantic search with `intrebare` and optional `n` (1–5) |
+| `POST` | `/chat`             | Chat with `mesaj` and optional `istoric` |
 
 Example guide creation request:
 

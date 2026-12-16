@@ -6,12 +6,12 @@ st.title("➕ Add a Career Guide")
 
 # Visible labels are in English; category values remain unchanged for API/DB compatibility.
 CATEGORY_LABELS = {
-    "Resume & Portfolio": "CV si portofoliu",
-    "Interviews": "Interviu",
-    "Salary Negotiation": "Negociere",
-    "IT Career Paths": "Roluri IT",
-    "On the Job": "La job",
-    "Other": "Altele",
+    "Resume & Portfolio": "Resume & Portfolio",
+    "Interviews": "Interviews",
+    "Salary Negotiation": "Salary Negotiation",
+    "IT Career Paths": "IT Career Paths",
+    "On the Job": "On the Job",
+    "Other": "Other",
 }
 
 with st.form("form_ghid_nou", clear_on_submit=True):
@@ -26,7 +26,7 @@ with st.form("form_ghid_nou", clear_on_submit=True):
 
 if trimis:
     if trimis:
-        ok, rezultat = api("POST","/ghiduri", json={"titlu": titlu, "categorie": categorie, "continut": continut}, timeout = 30)
+        ok, rezultat = api("POST", "/guides", json={"titlu": titlu, "categorie": categorie, "continut": continut}, timeout = 30)
 
         if ok:
             st.success(f"Guide '{rezultat['titlu']}' was added successfully!")
